@@ -45,6 +45,9 @@ ln:建立一个链接
 **find**
 * find -name "test"//查找文件名称包含test的文件
 * find . -name "*.c"//将目前目录及其子目录下所有延伸档名是 c 的文件列出来。
+* 查找文件中包含某个字符串的行数 find analytics_2019-02-13.csv.51 | xargs cat | grep .*bookorder.* |wc -l 
+
+**tar**：压缩、解压文件
 
 **实时查看日志文件的前后几行**
 tail -n 1000:显示后1000行
@@ -64,6 +67,9 @@ head -n 1000:显示前面1000行
    * p:显示建立相关连接的程序名
    * netstat-ntlp:查找当前tcp端口
    * netstat-ntulp | grep 80 :查找所有80端口的使用情况
+
+**查看进程**
+* ps-elf：查看进程的静态统计信息
 
 * kill 杀死进程
    * 在查到端口占用的进程后，如果要杀掉对应的进程可以使用kill命令

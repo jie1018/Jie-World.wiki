@@ -43,6 +43,44 @@ rm:删除文件/目录
 ln:建立一个链接 
 
 find -name 在文件系统中查找某个文件
+find -name "test"//查找文件名称包含test的文件
+
+**端口占用情况**
+* lsof(list open file):列出当前系统打开文件的工具
+  * lsof -i:8000//查看服务器端口8000的占用情况
+  * [root@localhost ~]# lsof -i:需要root权限
+
+* netstat-tunlp:显示tcp/udp端口占用情况
+   * t:tcp  
+   * u:udp  
+   * n：拒绝显示别名，能显示数字的全部转化为数字 
+   * l:仅列出listen的服务状态 
+   * p:显示建立相关连接的程序名
+   * netstat-ntlp:查找当前tcp端口
+   * netstat-ntulp | grep 80 :查找所有80端口的使用情况
+
+* kill 杀死进程
+   * 在查到端口占用的进程后，如果要杀掉对应的进程可以使用kill命令
+   * kill-9 PID  kill-9 26993(刚刚查到的进程的PID)
+
+查看网络连接状态 netstat-an
+
+查看主机名 hostname
+
+查看内存 free-g 按照G的大小显示内存大小
+
+查看文件系统中各个硬盘的大小 df
+
+awk 把文件逐行读入，以空格为默认分隔符进行切片，切开的部分再做其他处理
+
+sed(stream editor 流编辑器) 以行为单位进行处理，替换/更新/删除文件里面的内容
+
+man 命令：查看命令的介绍
+
+top 实时显示进程的动态 
+
+
+
 
 文本查看
 
@@ -68,6 +106,9 @@ echo:输出文件到屏幕
 
 查看系统进程 ps-aux  
 
+**LINUX查看端口占用情况**
+* lsof(list open file):列出当前系统打开文件的工具
+  * 
 kill 杀死进程
 
 查看开了哪些端口 netstat-lnp

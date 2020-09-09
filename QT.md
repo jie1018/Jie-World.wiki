@@ -15,3 +15,6 @@
 * Containers:scroll area、tab widget、Dock Widget
 * Input Widget:combo Box、Line Edit、Text Edit
 * Display Widgets:Label、Text Browser 
+
+**MDI Area**
+* 在主窗口可以同时创建多个同类型MDI子窗口，这些 MDI 子窗口在主窗口里显示，并共享主窗口上的工具栏和菜单等操作功能
